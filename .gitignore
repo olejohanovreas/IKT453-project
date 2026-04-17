@@ -1,0 +1,27 @@
+# Data files
+data/raw/
+data/cleaned/
+*.csv
+*.xlsx
+
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker volumes
+mysql-data/
+mongo-data/
+cassandra-data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DELab7 reference (not part of project)
+DELab7/
